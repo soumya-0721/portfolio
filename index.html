@@ -9,7 +9,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&display=swap" rel="stylesheet" />
 
   <!-- Font Awesome 6 (free icons) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
@@ -43,7 +43,6 @@
 
   <!-- ==================== HERO ==================== -->
   <section class="hero" id="hero">
-    <!-- Floating background elements -->
     <div class="floating-circle c1"></div>
     <div class="floating-circle c2"></div>
     <div class="floating-circle c3"></div>
@@ -81,7 +80,6 @@
       </div>
     </div>
 
-    <!-- Scroll indicator -->
     <div class="scroll-indicator">
       <span></span>
     </div>
@@ -98,12 +96,51 @@
 
       <div class="about-grid">
         <div class="about-image-wrapper">
-          <div class="about-image-placeholder glass-card">
+          <div class="about-image-placeholder glass-card" id="aboutAvatar">
             <div class="image-inner">
-              <i class="fas fa-user-astronaut"></i>
+              <svg class="astronaut-svg" viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Astronaut avatar">
+                <!-- Antenna -->
+                <line x1="50" y1="12" x2="50" y2="4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="50" cy="4" r="2.5" fill="currentColor"/>
+
+                <!-- Helmet -->
+                <circle cx="50" cy="30" r="18" stroke="currentColor" stroke-width="2.5"/>
+
+                <!-- Visor -->
+                <ellipse cx="50" cy="30" rx="11" ry="8" fill="currentColor" opacity="0.2"/>
+                <ellipse cx="46" cy="27" rx="4" ry="3" fill="currentColor" opacity="0.3"/>
+
+                <!-- Body -->
+                <path d="M34 48 C34 44, 36 42, 40 42 L60 42 C64 42, 66 44, 66 48 L70 82 C70 86, 66 88, 62 88 L38 88 C34 88, 30 86, 30 82 Z" stroke="currentColor" stroke-width="2.5"/>
+
+                <!-- Chest panel -->
+                <rect x="42" y="52" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                <circle cx="47" cy="58" r="2" fill="currentColor" opacity="0.4"/>
+                <circle cx="53" cy="58" r="2" fill="currentColor" opacity="0.4"/>
+
+                <!-- Left leg -->
+                <path d="M40 88 L34 112" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <path d="M60 88 L66 112" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+
+                <!-- Left arm (static) -->
+                <path d="M34 52 L22 44 L18 50" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- Right arm (waving) -->
+                <g class="wave-arm">
+                  <path d="M66 52 L78 42 L74 34" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="74" cy="34" r="3.5" fill="currentColor"/>
+                </g>
+              </svg>
               <span>Soumya</span>
             </div>
             <div class="image-ring"></div>
+            <div class="avatar-greeting" id="avatarGreeting">
+              <div class="greeting-bubble">
+                <span class="greeting-emoji">👋</span>
+                <span class="greeting-text" id="greetingText" data-text="Hi, I&#39;m Soumya.&#10;Welcome to my portfolio "></span>
+                <span class="greeting-rocket">🚀</span>
+              </div>
+            </div>
           </div>
           <div class="experience-badge glass-card">
             <span class="exp-number">1+</span>
@@ -164,7 +201,6 @@
       </div>
 
       <div class="skills-grid">
-        <!-- Programming Languages -->
         <div class="skill-category glass-card">
           <div class="skill-category-header">
             <i class="fas fa-code"></i>
@@ -192,7 +228,6 @@
           </div>
         </div>
 
-        <!-- Frontend -->
         <div class="skill-category glass-card">
           <div class="skill-category-header">
             <i class="fas fa-paint-brush"></i>
@@ -220,7 +255,6 @@
           </div>
         </div>
 
-        <!-- Backend & Database -->
         <div class="skill-category glass-card">
           <div class="skill-category-header">
             <i class="fas fa-server"></i>
@@ -248,7 +282,6 @@
           </div>
         </div>
 
-        <!-- Tools & Others -->
         <div class="skill-category glass-card">
           <div class="skill-category-header">
             <i class="fas fa-tools"></i>
@@ -277,7 +310,6 @@
         </div>
       </div>
 
-      <!-- Skill tags -->
       <div class="skill-tags">
         <span class="skill-tag">Python</span>
         <span class="skill-tag">JavaScript</span>
@@ -412,7 +444,6 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Project 1 -->
         <div class="project-card glass-card">
           <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
           <div class="project-category">Major Project</div>
@@ -435,7 +466,6 @@
           </div>
         </div>
 
-        <!-- Project 2 -->
         <div class="project-card glass-card">
           <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
           <div class="project-category">Mini Project</div>
@@ -621,37 +651,171 @@
     </div>
   </section>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <a href="#hero" class="nav-logo">Soumya<span class="gold-dot">.</span></a>
-          <p>Full Stack Developer &amp; AI Engineer</p>
-        </div>
-
-        <div class="footer-links">
-          <a href="#hero">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </div>
-
-        <div class="footer-social">
-          <a href="https://github.com/soumya-0721" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://linkedin.com/in/soumyaaleshwaram-165055316" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="mailto:aleshwaramsoumya@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        </div>
-      </div>
-
-      <div class="footer-divider"></div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Aleshwaram Soumya. Crafted with <i class="fas fa-heart" style="color: #D4AF37;"></i> from scratch.</p>
-      </div>
-    </div>
-  </footer>
-
 </body>
+
+<script>
+(function() {
+  var avatar = document.getElementById('aboutAvatar');
+  var greetText = document.getElementById('greetingText');
+  var rocket = document.querySelector('.greeting-rocket');
+  if (!avatar || !greetText) return;
+
+  var speaking = false;
+  var typingTimer = null;
+  var safetyTimer = null;
+  var isTyping = false;
+  var preferredVoice = null;
+  var speechSupported = ('speechSynthesis' in window);
+  var fullText = greetText.getAttribute('data-text') || '';
+
+  function loadVoice() {
+    try {
+      var voices = window.speechSynthesis.getVoices();
+      preferredVoice = voices.find(function(v) { return v.lang.startsWith('en') && v.name.indexOf('Female') !== -1; })
+        || voices.find(function(v) { return v.lang.startsWith('en-US'); })
+        || voices.find(function(v) { return v.lang.startsWith('en'); })
+        || null;
+    } catch(e) {}
+  }
+
+  if (speechSupported) {
+    if (window.speechSynthesis.getVoices().length === 0) {
+      window.speechSynthesis.onvoiceschanged = loadVoice;
+    }
+    loadVoice();
+  }
+
+  function setSpeaking(val) {
+    speaking = val;
+    if (val) {
+      avatar.classList.add('speaking');
+    } else {
+      avatar.classList.remove('speaking');
+    }
+  }
+
+  function resetGreeting() {
+    if (typingTimer) {
+      clearInterval(typingTimer);
+      typingTimer = null;
+    }
+    if (safetyTimer) {
+      clearTimeout(safetyTimer);
+      safetyTimer = null;
+    }
+    if (avatar._speechDelay) {
+      clearTimeout(avatar._speechDelay);
+      avatar._speechDelay = null;
+    }
+    isTyping = false;
+    greetText.textContent = '';
+    greetText.className = 'greeting-text';
+    if (rocket) rocket.className = 'greeting-rocket';
+  }
+
+  function typeChar(text) {
+    // Convert newlines to <br/> for display
+    return text.replace(/\n/g, '<br/>');
+  }
+
+  function startTyping(callback) {
+    resetGreeting();
+    isTyping = true;
+    var index = 0;
+    greetText.classList.add('typing');
+
+    typingTimer = setInterval(function() {
+      if (index < fullText.length) {
+        greetText.innerHTML = typeChar(fullText.substring(0, index + 1));
+        index++;
+      } else {
+        clearInterval(typingTimer);
+        typingTimer = null;
+        isTyping = false;
+        greetText.classList.remove('typing');
+        greetText.classList.add('done');
+        if (rocket) {
+          rocket.classList.add('show');
+        }
+        if (callback) callback();
+      }
+    }, 45);
+  }
+
+  function startSpeech() {
+    if (!speechSupported) {
+      setSpeaking(true);
+      safetyTimer = setTimeout(function() { setSpeaking(false); }, 2000);
+      return;
+    }
+
+    try {
+      if (speaking) {
+        window.speechSynthesis.cancel();
+      }
+
+      var utterance = new SpeechSynthesisUtterance("Hi, I'm Soumya. Welcome to my portfolio!");
+      utterance.rate = 1.0;
+      utterance.pitch = 1.1;
+      utterance.volume = 1;
+      if (preferredVoice) utterance.voice = preferredVoice;
+
+      setSpeaking(true);
+
+      safetyTimer = setTimeout(function() { setSpeaking(false); }, 5000);
+
+      utterance.onend = function() {
+        clearTimeout(safetyTimer);
+        safetyTimer = null;
+        setSpeaking(false);
+      };
+      utterance.onerror = function() {
+        clearTimeout(safetyTimer);
+        safetyTimer = null;
+        setSpeaking(false);
+      };
+
+      window.speechSynthesis.speak(utterance);
+    } catch(e) {
+      setSpeaking(true);
+      safetyTimer = setTimeout(function() { setSpeaking(false); }, 2000);
+    }
+  }
+
+  avatar.addEventListener('mouseenter', function() {
+    if (speaking || isTyping) {
+      if (speechSupported) {
+        try { window.speechSynthesis.cancel(); } catch(e) {}
+      }
+      resetGreeting();
+    }
+
+    // Start typing and speech in parallel
+    startTyping(function() {
+      // Typing finished — rocket already shown, nothing more needed
+    });
+
+    // Start speech quickly (after a short delay for the tooltip to appear)
+    var speechDelay = setTimeout(function() {
+      startSpeech();
+    }, 400);
+
+    // Store the speech delay so we can cancel it on mouseleave
+    avatar._speechDelay = speechDelay;
+  });
+
+  avatar.addEventListener('mouseleave', function() {
+    if (avatar._speechDelay) {
+      clearTimeout(avatar._speechDelay);
+      avatar._speechDelay = null;
+    }
+    if (speechSupported) {
+      try { window.speechSynthesis.cancel(); } catch(e) {}
+    }
+    setSpeaking(false);
+    resetGreeting();
+  });
+})();
+</script>
+
 </html>
